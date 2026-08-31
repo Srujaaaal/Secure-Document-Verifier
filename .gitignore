@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+.env
+.env.*
+.env.local
+.env.production
+.env.development
+Server/uploaded_files/
+Server/file_registry.json
